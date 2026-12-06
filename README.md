@@ -1628,6 +1628,10 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 
 - [bt-re-mad-skillz](https://github.com/darkmentorllc/bt-re-mad-skillz) - LLM skills for Bluetooth Controller firmware RE at the HCI layer, for Claude Code and ChatGPT/Codex.
 
+### Vulnerability Intelligence
+
+- [CISA KEV and NVD CVE Vulnerability MCP](https://github.com/theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp) - Zero-key MCP server for checking CISA Known Exploited Vulnerabilities and NVD CVE advisories affecting IoT and connected firmware ([hosted](https://mcpstamp.com/free-servers/cisa-kev-nvd-cve-vulnerability-mcp/)).
+
 ---
 
 ## Contributing
