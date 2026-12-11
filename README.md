@@ -610,6 +610,7 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [Secure OTA Boot Chains and Firmware Verification](https://promwad.com/news/secure-ota-boot-chains-firmware-verification)
 - [The Key to Firmware Security in Connected IoT Devices](https://www.keyfactor.com/blog/firmware-security-iot-devices/)
 - [Security Considerations for OTA Updates - Stack Overflow](https://stackoverflow.blog/2020/12/14/security-considerations-for-ota-software-updates-for-iot-gateway-devices/)
+- [OTA Firmware Updates for IoT Devices: Slots, Rollback and Security](https://indeema.com/blog/ota-firmware-updates)
 
 #### Attack Vectors
 
