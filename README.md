@@ -1455,6 +1455,7 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [Lenovo Watch X Privacy Issues](https://www.checkmarx.com/blog/lenovo-watch-watching-you/)
 - [Smart Scale Privacy Issues](https://www.checkmarx.com/blog/smart-scale-privacy-issues-iot/)
 - [Besder IP Camera Security Analysis](https://github.com/KostasEreksonas/Besder-6024PB-XMA501-ip-camera-security-investigation)
+- [Which Chip Makers Publish Security Advisories (40 Zephyr SoC vendors checked)](https://securebydesignlabs.com/research/chip-maker-psirts/)
 
 ### Blogs
 
