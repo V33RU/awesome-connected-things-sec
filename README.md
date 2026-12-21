@@ -59,6 +59,9 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
   - [Memory Extraction](#memory-extraction)
   - [Side-Channel and Fault Injection](#side-channel-and-fault-injection)
   - [PCIe and DMA Attacks](#pcie-and-dma-attacks)
+  - [Rowhammer Attacks](#rowhammer-attacks)
+  - [CPU Microarchitectural Attacks](#cpu-microarchitectural-attacks)
+  - [Vendor Chip Vulnerabilities](#vendor-chip-vulnerabilities)
 - [Wireless Protocols](#wireless-protocols)
   - [RF Fundamentals](#rf-fundamentals)
   - [Bluetooth / BLE](#bluetooth--ble)
@@ -94,6 +97,9 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
   - [CoAP](#coap)
   - [mTLS](#mtls)
   - [IoT Protocols Overview](#iot-protocols-overview)
+  - [UPnP and Service Discovery](#upnp-and-service-discovery)
+  - [Embedded TCP/IP Stack Vulnerabilities](#embedded-tcpip-stack-vulnerabilities)
+  - [DNS and TLS](#dns-and-tls)
 - [Cloud and Backend Security](#cloud-and-backend-security)
   - [AWS IoT Security](#aws-iot-security)
   - [Firebase / Cloud Misconfigurations](#firebase--cloud-misconfigurations)
@@ -104,6 +110,13 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
   - [ICS/SCADA](#icsscada)
   - [Automotive Security](#automotive-security)
   - [EV Chargers](#ev-chargers)
+- [Critical Vulnerabilities and Zero-Days](#critical-vulnerabilities-and-zero-days)
+  - [Medical Devices](#medical-devices)
+  - [Vehicles](#vehicles)
+  - [Mobile Zero-Click](#mobile-zero-click)
+  - [Routers and Edge Devices](#routers-and-edge-devices)
+  - [Cameras, NAS and Printers](#cameras-nas-and-printers)
+  - [Energy, Drones and Robots](#energy-drones-and-robots)
 - [Payment Systems](#payment-systems)
   - [ATM Hacking](#atm-hacking)
   - [Payment Village](#payment-village)
@@ -257,6 +270,96 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [A Practical Tutorial on PCIe for Total Beginners on Windows - Part 2](https://ctf.re/kernel/pcie/tutorial/dma/mmio/tlp/2024/03/26/pcie-part-2/)
 - [PCIe DMA Attack against a Secured Jetson Nano (CVE-2022-21819)](https://www.thegoodpenguin.co.uk/blog/pcie-dma-attack-against-a-secured-jetson-nano-cve-2022-21819/)
 
+### Rowhammer Attacks
+
+- [GPUBreach: GPU Rowhammer to Privilege Escalation (2026)](https://gpubreach.ca)
+- [GPUThor: Rowhammer on ECC-Protected NVIDIA GPUs (2026)](https://www.gputhor.com/)
+- [MChammer: Rowhammer Countermeasures on DDR5 (2026)](https://www.intel.com/content/www/us/en/security-center/announcement/intel-security-announcement-2026-11-16-002.html)
+- [Phoenix: Rowhammer on DDR5 (2025)](https://comsec.ethz.ch/research/dram/phoenix/)
+- [Blacksmith: Scalable Rowhammering in the Frequency Domain (2021)](https://comsec.ethz.ch/research/dram/blacksmith/)
+- [TRRespass: Many-Sided Rowhammer on DDR4 (2020)](https://www.vusec.net/projects/trrespass/)
+- [RAMBleed (2019)](https://rambleed.com/)
+- [Drammer: Deterministic Rowhammer on Mobile Platforms (2016)](https://vvdveen.com/publications/drammer.pdf)
+- [Exploiting the DRAM Rowhammer Bug to Gain Kernel Privileges (2015)](https://projectzero.google/2015/03/exploiting-dram-rowhammer-bug-to-gain.html)
+- [Flipping Bits in Memory Without Accessing Them (2014)](https://people.inf.ethz.ch/omutlu/pub/dram-row-hammer_isca14.pdf)
+
+### CPU Microarchitectural Attacks
+
+- [GhostWrite: RISC-V XuanTie CPU Bug (2024)](https://ghostwriteattack.com/)
+- [Hertzbleed (2022)](https://www.hertzbleed.com/)
+- [Retbleed (2022)](https://comsec.ethz.ch/research/microarch/retbleed/)
+- [RIDL and Fallout (Microarchitectural Data Sampling) (2019)](https://mdsattacks.com/)
+- [Meltdown (2018)](https://meltdownattack.com/)
+- [Spectre Attacks: Exploiting Speculative Execution (2018)](https://spectreattack.com/)
+
+### Vendor Chip Vulnerabilities
+
+#### Apple
+
+- [ACE up the Sleeve: Apple USB-C Controller (2024)](https://media.ccc.de/v/38c3-ace-up-the-sleeve-hacking-into-apple-s-new-usb-c-controller)
+- [GoFetch (2024)](https://gofetch.fail/)
+- [Operation Triangulation: Undocumented Apple SoC MMIO (2023)](https://securelist.com/operation-triangulation-the-last-hardware-mystery/111669/)
+- [PACMAN: Bypassing Pointer Authentication on Apple M1 (2022)](https://pacmanattack.com/)
+- [M1RACLES: Apple M1 Covert Channel (2021)](https://m1racles.com/)
+- [checkm8 (2019)](https://kb.cert.org/vuls/id/941987/)
+
+#### AMD
+
+- [Mior: Device-as-Memory Attack on AMD SEV-SNP (2026)](https://xca-attacks.github.io/mior/)
+- [StackWarp: AMD SEV-SNP Stack Pointer Manipulation (2026)](https://stackwarpattack.com/)
+- [EntrySign: AMD Microcode Signature Bypass (2025)](https://bughunters.google.com/blog/5424842357473280/zen-and-the-art-of-microcode-hacking)
+- [BadRAM: Memory Aliasing Against AMD SEV-SNP (2024)](https://badram.eu/)
+- [Sinkclose: AMD SMM Lock Bypass (2024)](https://www.ioactive.com/event/def-con-talk-amd-sinkclose-universal-ring-2-privilege-escalation/)
+- [Zenbleed (2023)](https://lock.cmpxchg8b.com/zenbleed.html)
+- [One Glitch to Rule Them All: AMD SEV (2021)](https://arxiv.org/abs/2108.04575)
+- [AMD PSP fTPM Remote Code Execution via Crafted EK Certificate (2018)](https://seclists.org/fulldisclosure/2018/Jan/12)
+
+#### Intel
+
+- [DDRop: Dropping DDR5 Writes (2026)](https://ddropattack.eu/)
+- [TEE.fail: DDR5 Bus Interposition (2025)](https://tee.fail/)
+- [Downfall (Gather Data Sampling) (2023)](https://downfall.page/)
+- [AEPIC Leak (2022)](https://aepicleak.com/)
+- [VoltPillager: Hardware Fault Injection on Intel SGX (2021)](https://www.usenix.org/conference/usenixsecurity21/presentation/chen-zitai)
+- [LVI: Load Value Injection (2020)](https://lviattack.eu/)
+- [PLATYPUS: Power Side Channels from Software (2020)](https://platypusattack.com/)
+- [Plundervolt (2019)](https://plundervolt.com/)
+- [Foreshadow (L1 Terminal Fault) (2018)](https://foreshadowattack.eu/)
+- [Running Unsigned Code in Intel Management Engine (2017)](https://www.blackhat.com/docs/eu-17/materials/eu-17-Goryachy-How-To-Hack-A-Turned-Off-Computer-Or-Running-Unsigned-Code-In-Intel-Management-Engine.pdf)
+- [The Memory Sinkhole (2015)](https://github.com/xoreaxeaxeax/sinkhole)
+
+#### NXP
+
+- [A Side Journey to Titan (2021)](https://ninjalab.io/a-side-journey-to-titan/)
+- [Breaking Code Read Protection on NXP LPC Microcontrollers (2017)](https://recon.cx/2017/brussels/resources/slides/RECON-BRX-2017-Breaking_CRP_on_NXP_LPC_Microcontrollers_slides.pdf)
+- [High Assurance Boot Vulnerabilities in NXP i.MX (2017)](https://blog.quarkslab.com/vulnerabilities-in-high-assurance-boot-of-nxp-imx-microprocessors.html)
+
+#### Secure Elements and TPM
+
+- [EUCLEAK: Side Channel on Infineon Secure Elements (2024)](https://ninjalab.io/eucleak/)
+- [faulTPM: Exposing AMD fTPMs' Deepest Secrets (2023)](https://arxiv.org/abs/2304.14717)
+- [TPM-FAIL (2019)](https://tpm.fail/)
+- [ROCA: Weak RSA Keys from Infineon Chips (2017)](https://crocs.fi.muni.cz/public/papers/rsa_ccs17)
+- [Deconstructing a 'Secure' Processor (2010)](https://www.blackhat.com/presentations/bh-dc-10/Tarnovsky_Chris/BlackHat-DC-2010-Tarnovsky-DASP-slides.pdf)
+
+#### Other SoC and MCU
+
+- [RP2350 Secure Boot Hacking Challenge (2025)](https://www.usenix.org/conference/woot25/presentation/muench)
+- [Glitched on Earth: Starlink User Terminal Modchip (2022)](https://github.com/KULeuven-COSIC/Starlink-FI)
+- [Thrangrycat: Defeating Cisco Trust Anchor (2019)](https://thrangrycat.com/)
+- [wallet.fail: Hacking Hardware Wallets (2018)](https://wallet.fail/)
+- [CLKSCREW (2017)](https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/tang)
+- [Breakthrough Silicon Scanning Discovers Backdoor in Military Chip (2012)](https://www.cl.cam.ac.uk/~sps32/ches2012-backdoor.pdf)
+- [Power Analysis Attacks on Xilinx Virtex-II Pro Bitstream Encryption (2011)](https://eprint.iacr.org/2011/390)
+- [Xbox 360 Reset Glitch Hack (2011)](https://free60.org/Hacks/Reset_Glitch_Hack/)
+- [Console Hacking 2010: PS3 Epic Fail (2010)](https://media.ccc.de/v/27c3-4087-en-console_hacking_2010)
+- [ESP32 Secure Boot Bypass via Voltage Glitching (2019)](https://limitedresults.com/results/pwn-the-esp32-secure-boot)
+- [nRF52 APPROTECT Bypass](https://www.cnx-software.com/2020/06/15/nordic-semi-nrf52-wisocs-are-susceptible-to-debug-resurrection-using-approtect-bypass/)
+- [Qualcomm Snapdragon BootROM Vulnerability (2026)](https://www.kaspersky.com/about/press-releases/kaspersky-discovers-vulnerability-in-qualcomm-snapdragon-chips-that-can-lead-to-data-loss-device-compromise)
+- [Qualcomm EDL Mode Exploitation (2018)](https://github.com/bkerler/edl)
+- [Extracting Qualcomm's KeyMaster Keys (2016)](https://bits-please.blogspot.com/2016/06/extracting-qualcomms-keymaster-keys.html)
+- [STM32 F0/F1 Read-out Protection Bypasses (2017)](https://www.usenix.org/system/files/conference/woot17/woot17-paper-obermaier.pdf)
+
 
 ---
 
@@ -315,6 +418,21 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [BlueDucky - HID Injection on Unpatched Android (CVE-2023-45866)](https://github.com/pentestfunctions/BlueDucky)
 - [Microsoft Bluetooth Driver Spoofing - CVE-2024-21306](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21306)
 - [Bluetooth Auracast / LE Audio Security Analysis](https://www.bluetooth.com/learn-about-bluetooth/recent-enhancements/le-audio/)
+- [WhisperPair: Hijacking Bluetooth Accessories via Google Fast Pair (2026)](https://whisperpair.eu/)
+- [Airoha Bluetooth Headphone Takeover (2025)](https://insinuator.net/2025/12/bluetooth-headphone-jacking-full-disclosure-of-airoha-race-vulnerabilities/)
+- [BLE Link-Layer Relay Attacks (2022)](https://www.nccgroup.com/research/technical-advisory-ble-proximity-authentication-vulnerable-to-relay-attacks/)
+- [Method Confusion Attack on Bluetooth Pairing (2021)](https://www.sec.in.tum.de/i20/publications/method-confusion-attack-on-bluetooth-pairing)
+- [BLESA: Spoofing Attacks against BLE Reconnections (2020)](https://www.usenix.org/conference/woot20/presentation/wu)
+- [BLEEDINGBIT (2018)](https://www.kb.cert.org/vuls/id/317277)
+
+#### Bluetooth Classic Vulnerabilities
+
+- [PerfektBlue: One-Click RCE in Automotive Bluetooth Stacks (2025)](https://perfektblue.pcacybersecurity.com/)
+- [BLUFFS: Bluetooth Forward and Future Secrecy Attacks (2023)](https://www.eurecom.fr/publication/7516/download/sec-publi-7516.3623066.pdf)
+- [BIAS: Bluetooth Impersonation Attacks (2020)](https://francozappa.github.io/about-bias/)
+- [InternalBlue: Bluetooth Controller Firmware Patching (2019)](https://arxiv.org/abs/1905.00631)
+- [KNOB Attack: Key Negotiation of Bluetooth (2019)](https://knobattack.com/)
+- [BlueBorne: Airborne Bluetooth Attack Chain (2017)](https://info.armis.com/rs/645-PDC-047/images/BlueBorne%20Technical%20White%20Paper_20171130.pdf)
 
 #### Conference Talks
 
@@ -373,6 +491,8 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [Zigator: Analyzing Security of Zigbee-Enabled Smart Homes](https://mews.sv.cmu.edu/papers/wisec-20.pdf)
 - [Security Analysis of Zigbee with Zigator and GNU Radio](https://mews.sv.cmu.edu/research/zigator/testbed-grcon2020-slides.pdf)
 - [Low-Cost ZigBee Selective Jamming](https://www.bastibl.net/reactive-zigbee-jamming/)
+- [IoT Goes Nuclear: Creating a ZigBee Chain Reaction (2017)](https://eyalro.net/project/iotworm.html)
+- [ZigBee Exploited: The Good, the Bad, and the Ugly (2015)](https://www.blackhat.com/docs/us-15/materials/us-15-Zillner-ZigBee-Exploited-The-Good-The-Bad-And-The-Ugly-wp.pdf)
 
 #### Tools - Software
 
@@ -408,6 +528,7 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [Do You Blindly Trust LoRaWAN Networks? - IOActive](https://www.ioactive.com/do-you-blindly-trust-lorawan-networks-for-iot/)
 - [LoRaWAN Encryption Keys Easy to Crack - Threatpost](https://threatpost.com/lorawan-encryption-keys-easy-to-crack-jeopardizing-security-of-iot-networks/152276/)
 - [LoPT: LoRa Penetration Testing Tool (PDF)](https://www.ijitee.org/wp-content/uploads/papers/v8i9S2/I10810789S219.pdf)
+- [LoRaWAN Networks Susceptible to Hacking (with LoRaWAN Auditing Framework) (2020)](https://ioactive.com/wp-content/uploads/2025/05/LoRaWAN-Networks-Susceptible-to-Hacking-v1.pdf)
 
 #### Tools
 
@@ -435,6 +556,11 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [Threadbare: Practical Attacks on Thread Networks (Black Hat USA 2024)](https://www.blackhat.com/us-24/briefings/schedule/#threadbare-practical-attacks-on-thread-networks-39616)
 - [Matter Specification 1.3 - Connectivity Standards Alliance](https://csa-iot.org/developer-resource/specifications-download-request/)
 - [Thread Group Security Analysis](https://www.threadgroup.org/Portals/0/documents/support/ThreadCommissioningWhitePaper_2120.pdf)
+- [MaDoS: Matter DoS Attacks via Secure Channel Status Reports (2026)](https://s3.eurecom.fr/docs/asiaccs26_zohdi.pdf)
+- [ThreadFuzzer: Fuzzing the Thread Mesh Protocol (2025)](https://arxiv.org/abs/2511.17283)
+- [Seamlessly Insecure: Uncovering Outsider Access Risks in AiDot-Controlled Matter Devices (2024)](https://safe-things-2024.github.io/accepted_papers/safethings24-final16.pdf)
+- [Z-Shave: Z-Wave S2 Downgrade Attack (2018)](https://pentestpartners.com/security-blog/z-shave-exploiting-z-wave-downgrade-attacks)
+- [Honey, I'm Home - Hacking Z-Wave Home Automation Systems (2013)](https://web.archive.org/web/20240912064131/https://sensepost.com/cms/resources/conferences/2013/bh_zwave/Security%20Evaluation%20of%20Z-Wave_WP.pdf)
 
 ### Cellular (GSM/LTE/5G)
 
@@ -465,6 +591,10 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [GSM Vulnerabilities with USRP B200](https://ieeexplore.ieee.org/document/7581461/)
 - [Security Testing 4G (LTE) Networks](https://web.archive.org/web/2018/https://labs.mwrinfosecurity.com/assets/BlogFiles/mwri-44con-lte-presentation-2012-09-11.pdf)
 - [Case Study of SS7/SIGTRAN Assessment](https://nullcon.net/website/archives/pdf/goa-2017/case-study-of-SS7-sigtran.pdf)
+- [5Ghoul: 5G NR Attacks on Qualcomm and MediaTek Modems (2023)](https://asset-group.github.io/disclosures/5ghoul/)
+- [IMP4GT: Impersonation Attacks in 4G Networks (2020)](https://imp4gt-attacks.net/)
+- [ReVoLTE: Eavesdropping Encrypted VoLTE Calls (2020)](https://revolte-attack.net/)
+- [Wideband GSM Sniffing (2010)](https://events.ccc.de/congress/2010/Fahrplan/events/4208.en.html)
 
 #### Tools
 
@@ -477,6 +607,10 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [RFID Discord Group](https://discord.gg/Z43TrcVyPr)
 - [SoK: Security of EMV Contactless Payment Systems](https://arxiv.org/pdf/2504.12812)
 - [NFC Relay Attack on Tesla Model Y](https://act-on.ioactive.com/acton/attachment/34793/f-6460b49e-1afe-41c3-8f73-17dc14916847/1/-/-/-/-/NFC-relay-TESlA_JRoriguez.pdf)
+- [MIFARE Classic: Static Encrypted Nonce Variant and Hardware Backdoors (2024)](https://blog.quarkslab.com/mifare-classic-static-encrypted-nonce-and-backdoors.html)
+- [Unsaflok: Forging Master Keys for Saflok Hotel Locks (2024)](https://www.unsaflok.com/)
+- [Dismantling iClass and iClass Elite (2012)](https://www.cs.ru.nl/~rverdult/Dismantling_iClass_and_iClass_Elite-ESORICS_2012.pdf)
+- [Dismantling MIFARE Classic (2008)](https://sos.cs.ru.nl/applications/rfid/2008-esorics.pdf)
 
 ### DECT (Digital Enhanced Cordless Telecommunications)
 
@@ -505,6 +639,17 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [Windows Wi-Fi Driver RCE Vulnerability - CVE-2024-30078](https://www.crowdfense.com/windows-wi-fi-driver-rce-vulnerability-cve-2024-30078/)
 - [When a Wi-Fi SSID Gives You Root on an MT02 Repeater - Part 1](https://chocapikk.com/posts/2025/when-a-wifi-name-gives-you-root/)
 - [When a Wi-Fi SSID Gives You Root on an MT02 Repeater - Part 2](https://chocapikk.com/posts/2025/when-a-wifi-name-gives-you-root-part-two/)
+- [AirSnitch: Breaking Wi-Fi Client Isolation (2026)](https://www.ndss-symposium.org/ndss-paper/airsnitch-demystifying-and-breaking-client-isolation-in-wi-fi-networks/)
+- [MediaTek mt_wifi: WPA2/WPA3 Authentication Bypass (2026)](https://seclists.org/oss-sec/2026/q4/1132)
+- [SSID Confusion Attack (2024)](https://www.top10vpn.com/research/wifi-vulnerability-ssid/)
+- [Framing Frames: Bypassing Wi-Fi Encryption by Manipulating Transmit Queues (2023)](https://www.usenix.org/conference/usenixsecurity23/presentation/schepers)
+- [FragAttacks: Fragmentation and Aggregation Attacks on Wi-Fi (2021)](https://www.fragattacks.com/)
+- [Kr00k: WPA2 Key Reuse in Broadcom/Cypress Wi-Fi Chips (2020)](https://www.eset.com/int/kr00k/)
+- [Dragonblood: Attacks on WPA3's Dragonfly Handshake (2019)](https://wpa3.mathyvanhoef.com/)
+- [PMKID Attack: WPA2 Offline Cracking (2018)](https://hashcat.net/forum/thread-7717.html)
+- [Broadpwn: BCM43xx Remote Code Execution (2017)](https://blog.exodusintel.com/2017/07/26/broadpwn/)
+- [Brute Forcing Wi-Fi Protected Setup (2011)](https://sviehb.files.wordpress.com/2011/12/viehboeck_wps.pdf)
+- [Breaking 104 Bit WEP in Less Than 60 Seconds (2007)](https://eprint.iacr.org/2007/120)
 
 #### Reverse Engineering WiFi
 
@@ -517,6 +662,7 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [ALL ABOUT USB-C: INTRODUCTION FOR HACKERS](https://hackaday.com/2022/12/06/usb-c-introduction-for-hackers/)
 - [Hi, My Name is Keyboard](https://github.com/skysafe/reblog/blob/main/cve-2024-0230/README.md)
 - [How to Weaponize the Yubikey](https://www.blackhillsinfosec.com/how-to-weaponize-the-yubikey/)
+- [BadUSB: Reprogrammed USB Controllers (2014)](https://srlabs.de/blog/usb-peripherals-turn)
 
 ### UWB (Ultra-Wideband)
 
@@ -817,6 +963,9 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [Penetration Testing Sesame Smart Door Lock](https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A1750933)
 - [Servisnet Tessa - MQTT Credentials Dump (Metasploit)](https://www.exploit-db.com/exploits/50713)
 - [Eclipse Mosquitto Unquoted Service Path](https://www.exploit-db.com/exploits/49673)
+- [Burglars' IoT Paradise: MQTT on IoT Clouds (2020)](https://sites.google.com/view/attackdemos/)
+- [The Fragility of Industrial IoT's Data Backbone (2018)](https://documents.trendmicro.com/assets/white_papers/wp-the-fragility-of-industrial-IoTs-data-backbone.pdf)
+- [Exposed MQTT Brokers: Critical Implications (2016)](https://www.youtube.com/watch?v=8yQ6FFHUkfE)
 
 #### Known CVEs
 
@@ -881,6 +1030,7 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 
 - [SpectralOps - Top IoT Protocol Security Issues](https://spectralops.io/blog/top-5-most-commonly-used-iot-protocols-and-their-security-issues/)
 - [CoAP Exposure Study (2024)](https://raid2024.github.io/papers/raid2024-9.pdf)
+- [CoAP Amplification Attack (2019)](https://www.netscout.com/blog/asert/coap-attacks-wild)
 
 ### mTLS
 
@@ -936,6 +1086,30 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [IoT Architecture](https://www.c-sharpcorner.com/UploadFile/f88748/internet-of-things-part-2/)
 - [Attacking IoT Devices from Web Perspective](https://lug.uniroma2.it/eventi/linux-day-23/files/Linux%20Day%20-%20Attacking%20IoT%20Devices.pdf)
 - [Awesome Industrial Protocols](https://github.com/Orange-Cyberdefense/awesome-industrial-protocols)
+
+### UPnP and Service Discovery
+
+- [CallStranger: UPnP SUBSCRIBE Abuse (2020)](https://www.kb.cert.org/vuls/id/339275)
+- [Apple Wireless Direct Link Attacks (2019)](https://www.usenix.org/conference/usenixsecurity19/presentation/stute)
+- [mDNS Responding to Queries from Outside the Local Link (2015)](https://kb.cert.org/vuls/id/550620)
+- [Security Flaws in Universal Plug and Play (2013)](https://www.rapid7.com/blog/post/2013/01/29/security-flaws-in-universal-plug-and-play-unplug-dont-play/)
+
+### Embedded TCP/IP Stack Vulnerabilities
+
+- [INFRA:HALT: NicheStack Vulnerabilities (2021)](https://jfrog.com/wp-content/uploads/2021/08/INFRA-HALT_Nichestack-Report_FINAL.pdf)
+- [NAME:WRECK: DNS Flaws in TCP/IP Stacks (2021)](https://www.forescout.com/research-labs/namewreck/)
+- [AMNESIA:33: Open Source TCP/IP Stacks (2020)](https://i.blackhat.com/eu-20/Wednesday/eu-20-dosSantos-How-Embedded-TCPIP-Stacks-Breed-Critical-Vulnerabilities-wp.pdf)
+- [Ripple20: Treck TCP/IP Stack (2020)](https://www.kb.cert.org/vuls/id/257161)
+- [URGENT/11: VxWorks TCP/IP Stack Flaws (2019)](https://www.windriver.com/security/announcements/tcp-ip-network-stack-ipnet-urgent11)
+
+### DNS and TLS
+
+- [uClibc DNS Poisoning (2022)](https://www.nozominetworks.com/blog/nozomi-networks-discovers-unpatched-dns-bug-in-popular-c-standard-library-putting-iot-at-risk)
+- [DNSpooq: dnsmasq Cache Poisoning and Memory Corruption (2021)](https://www.kb.cert.org/vuls/id/434904)
+- [SAD DNS: Side-Channel DNS Cache Poisoning (2020)](https://www.saddns.net/)
+- [House of Keys: Shared Keys in Embedded Firmware (2015)](https://sec-consult.com/blog/detail/house-of-keys-industry-wide-https/)
+- [Heartbleed (2014)](https://heartbleed.com/)
+- [Mining Your Ps and Qs: Weak Keys in Network Devices (2012)](https://factorable.net/)
 
 ## Cloud and Backend Security
 
@@ -1032,6 +1206,16 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [OPC UA Deep Dive Series - Parts 1-5](https://claroty.com/team82/research/opc-ua-deep-dive-history-of-the-opc-ua-protocol)
 - [Inside a New OT/IoT Cyberweapon: IOCONTROL](https://claroty.com/team82/research/inside-a-new-ot-iot-cyber-weapon-iocontrol)
 - [Attention, High Voltage: Exploring the Attack Surface of the Rockwell Automation PowerMonitor 1000](https://claroty.com/team82/research/attention-high-voltage-exploring-the-attack-surface-of-the-rockwell-automation-powermonitor-1000)
+- [OPC UA Cryptographic Authentication Bypass (2025)](https://www.youtube.com/watch?v=dFYR2oOK8wg)
+- [FrostyGoop: Modbus-Based ICS Malware (2024)](https://www.dragos.com/blog/protect-against-frostygoop-ics-malware-targeting-operational-technology)
+- [PIPEDREAM / INCONTROLLER ICS Toolkit (2022)](https://www.youtube.com/watch?v=_dz6VNYSSJ0)
+- [Rogue7: Rogue Engineering Station Attacks on S7 (2019)](https://i.blackhat.com/USA-19/Thursday/us-19-Bitan-Rogue7-Rogue-Engineering-Station-Attacks-On-S7-Simatic-PLCs-wp.pdf)
+- [Industroyer: Grid Protocol Malware (2017)](https://www.welivesecurity.com/2017/06/12/industroyer-biggest-threat-industrial-control-systems-since-stuxnet/)
+- [Modbus Unauthenticated Command Injection (2017)](https://www.youtube.com/watch?v=A_B69Rifu1g)
+- [TRITON: Safety Instrumented System Attack (2017)](https://cloud.google.com/blog/topics/threat-intelligence/attackers-deploy-new-ics-attack-framework-triton)
+- [Project Robus: DNP3 Implementation Flaws (2014)](https://dale-peterson.com/2014/01/23/s4x14-video-crain-sistrunk-project-robus-master-serial-killer/)
+- [Project Basecamp: Insecure by Design PLCs (2012)](https://github.com/digitalbond/Basecamp)
+- [Exploiting Siemens Simatic S7 PLCs (2011)](https://media.blackhat.com/bh-us-11/Beresford/BH_US11_Beresford_S7_PLCs_WP.pdf)
 
 ### Automotive Security
 
@@ -1052,6 +1236,22 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [Pwn2Own Automotive (ZDI Blog Category - 2024 & 2025 Tokyo)](https://www.zerodayinitiative.com/blog/category/Pwn2Own)
 - [Synacktiv Publications - Pwn2Own Automotive Writeups](https://www.synacktiv.com/publications)
 - [Awesome CAN Bus - Curated Resources](https://github.com/iDoka/awesome-canbus)
+- [CAN Error Handling: Scan-Then-Strike Attack (2021)](https://www.usenix.org/conference/usenixsecurity21/presentation/serag)
+- [Free-Fall: Tesla Model S from Wireless to CAN Bus (2017)](https://www.blackhat.com/docs/us-17/thursday/us-17-Nie-Free-Fall-Hacking-Tesla-From-Wireless-To-CAN-Bus-wp.pdf)
+- [CAN Bus-Off Attack (2016)](https://rtcl.eecs.umich.edu/rtclweb/assets/publications/2016/ktcho_busoff_CCS_16.pdf)
+- [Adventures in Automotive Networks and Control Units (2013)](https://illmatics.com/car_hacking.pdf)
+- [Comprehensive Experimental Analyses of Automotive Attack Surfaces (2011)](https://www.autosec.org/pubs/cars-usenixsec2011.pdf)
+- [Experimental Security Analysis of a Modern Automobile (2010)](https://www.autosec.org/pubs/cars-oakland2010.pdf)
+- [RollBack: Time-Agnostic Replay Attack on RKE Systems (2022)](https://arxiv.org/abs/2210.11923)
+- [Rolling-PWN: Honda Rolling Code Desync Attack (2022)](https://rollingpwn.github.io/rolling-pwn/)
+- [Tesla Model X Keyless Entry Attack (2020)](https://www.imec-int.com/en/press/belgian-security-researchers-ku-leuven-and-imec-demonstrate-serious-flaws-tesla-model-x)
+- [Fast, Furious and Insecure: Tesla Model S Keyless Entry (2018)](https://www.esat.kuleuven.be/cosic/news/fast-furious-and-insecure-passive-keyless-entry-and-start-in-modern-supercars/)
+- [MouseJack (2016)](https://www.bastille.net/research/vulnerabilities/mousejack/technical-details)
+- [Dismantling Megamos Crypto (2015)](https://www.usenix.org/conference/usenixsecurity15/technical-sessions/presentation/verdult)
+- [RollJam: Drive It Like You Hacked It (2015)](https://samy.pl/defcon2015/)
+- [Relay Attacks on Passive Keyless Entry and Start Systems (2011)](https://eprint.iacr.org/2010/332)
+- [Physical Cryptanalysis of KeeLoq Code Hopping Applications (2008)](https://eprint.iacr.org/2008/058)
+- [Back in the Driver's Seat: Recovering Critical Data from Tesla Autopilot Using Voltage Glitching (2023)](https://media.ccc.de/v/37c3-12144-back_in_the_driver_s_seat_recovering_critical_data_from_tesla_autopilot_using_voltage_glitching)
 
 ### EV Chargers
 
@@ -1060,6 +1260,115 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [Reverse engineering an EV charger](https://www.mnemonic.io/no/resources/blog/reverse-engineering-an-ev-charger/)
 - [Pwn2Own Automotive 2024: Autel MaxiCharger Analysis (Computest Sector7)](https://sector7.computest.nl/post/2024-04-pwn2own-automotive-autel-maxicharger/)
 - [SaiFlow Blog - OCPP/EV Charging Protocol Vulnerabilities](https://www.saiflow.com/blog/)
+- [HotWire: EV Impersonation and Forced Discharge (2026)](https://www.usenix.org/conference/woot26/presentation/chen)
+- [ISO 15118 Plug and Charge Relay Attack (2026)](https://www.youtube.com/watch?v=8ogVJCsyyt4)
+- [OCPP Charger Connection Hijacking (2023)](https://thehackernews.com/2023/02/is-your-ev-charging-station-safe-new.html)
+- [Brokenwire: Wireless Disruption of CCS Charging (2022)](https://www.brokenwire.fail/)
+- [Losing the Car Keys: PHY-Layer Insecurity in EV Charging (2019)](https://www.usenix.org/conference/usenixsecurity19/presentation/baker)
+- [V2G Injector: Attacking Charging over Power-Line (2019)](https://github.com/FlUxIuS/V2GInjector)
+
+---
+
+## Critical Vulnerabilities and Zero-Days
+
+### Medical Devices
+
+- [Eppendorf BioFlo 320 Bioreactor Hard-Coded VNC Password (2026)](https://nvd.nist.gov/vuln/detail/CVE-2026-7251)
+- [OFFIS DCMTK DICOM Toolkit Path Traversal (2026)](https://nvd.nist.gov/vuln/detail/CVE-2026-50003)
+- [Contec CMS8000 Patient Monitor Backdoor and RCE (2025)](https://cisa.gov/news-events/ics-medical-advisories/icsma-25-030-01)
+- [MedDream PACS Server DICOM Parsing RCE (2025)](https://www.zerodayinitiative.com/advisories/ZDI-25-243/)
+- [Baxter Connex Health Portal SQL Injection (2024)](https://cisa.gov/news-events/ics-medical-advisories/icsma-24-249-01)
+- [Baxter Life2000 Ventilator Flaws (2024)](https://cisa.gov/news-events/ics-medical-advisories/icsma-24-319-01)
+- [Illumina Universal Copy Service: DNA Sequencer RCE (2023)](https://cisa.gov/news-events/ics-medical-advisories/icsma-23-117-01)
+- [Access:7: PTC Axeda Remote Agent Flaws (2022)](https://www.forescout.com/blog/access-7-vulnerabilities-impact-supply-chain-component-in-medical-and-iot-device-models)
+- [JekyllBot:5: Aethon TUG Hospital Robot Takeover (2022)](https://us-cert.cisa.gov/ics/advisories/icsa-22-102-05)
+- [B. Braun Infusomat Infusion Pump Dose Tampering (2021)](https://us-cert.cisa.gov/ics/advisories/icsma-21-294-01)
+- [NUCLEUS:13: Nucleus TCP/IP Stack Flaws (2021)](https://www.forescout.com/research-labs/nucleus-13/)
+- [PwnedPiper: Swisslog Translogic Pneumatic Tube System (2021)](https://www.armis.com/PwnedPiper)
+- [MDhex: GE CARESCAPE Patient Monitoring Flaws (2020)](https://us-cert.cisa.gov/ics/advisories/icsma-20-023-01)
+- [BD Alaris Gateway Workstation Unauthorized Firmware (2019)](https://www.cisa.gov/ics/advisories/ICSMA-19-164-01)
+- [Medtronic Conexus Cardiac Implant Telemetry Flaw (2019)](https://cisa.gov/ics/advisories/ICSMA-19-080-01)
+- [Natus NeuroWorks EEG Software RCE (2018)](https://blog.talosintelligence.com/vulnerability-spotlight-natus/)
+
+### Vehicles
+
+- [BLE Theft Auto: KARR Aftermarket Car Security Systems (2026)](https://bleauto.sysnet.ucsd.edu/)
+- [Two Automaker Connected-Vehicle Backends Takeover (2026)](https://www.tomshardware.com/tech-industry/cyber-security/all-net-connected-vehicles-from-two-major-automakers-allowed-hackers-to-remotely-unlock-doors-and-start-the-engine-now-patched-hard-coded-credentials-and-bypassed-mfa-security-showcase-a-lack-of-101-level-best-practices)
+- [Nissan Leaf Remote Compromise to Steering Control (2025)](https://www.securityweek.com/nissan-leaf-hacked-for-remote-spying-physical-takeover/amp/)
+- [Tesla Model 3 Zero-Click RCE via TPMS (2025)](https://www.zerodayinitiative.com/advisories/ZDI-25-265)
+- [Truck-to-Truck Worm via Commercial ELDs (2024)](https://www.ndss-symposium.org/wp-content/uploads/vehiclesec2024-47-paper.pdf)
+- [Syrus4 Fleet IoT Gateway Unsecured MQTT RCE (2023)](https://nvd.nist.gov/vuln/detail/CVE-2023-6248)
+- [MiCODUS MV720 GPS Tracker Flaws (2022)](https://www.cisa.gov/ics/advisories/icsa-22-200-01)
+- [PLC4TRUCKS: Trailer Brake Controller RF Exposure (2022)](https://www.cisa.gov/uscert/ics/advisories/icsa-22-063-01)
+- [TBONE: Zero-Click Tesla Infotainment Exploit via Drone (2021)](https://securityweek.com/tesla-car-hacked-remotely-drone-zero-click-exploit)
+- [Smart Car Alarm API Flaws: Viper and Pandora (2019)](https://www.pentestpartners.com/security-blog/gone-in-six-seconds-exploiting-car-alarms/)
+- [Tesla Autopilot Remote Root and Steering Control (2019)](https://keenlab.tencent.com/en/2019/03/29/Tencent-Keen-Security-Lab-Experimental-Security-Research-of-Tesla-Autopilot/)
+- [BMW Connected Car Remote Exploitation (2018)](https://keenlab.tencent.com/en/2018/05/22/New-CarHacking-Research-by-KeenLab-Experimental-Security-Assessment-of-BMW-Cars/)
+
+### Mobile Zero-Click
+
+- [0-Click Exploit Chains for Pixel 9 and Pixel 10 (2026)](https://projectzero.google/2026/01/pixel-0-click-part-1.html)
+- [Android Wireless ADB Authentication Bypass (2026)](https://source.android.com/docs/security/bulletin/2026/2026-05-01)
+- [Pegasus iMessage Zero-Click Against Serbian Activist (2026)](https://citizenlab.ca/research/pegasus-spyware-infection-of-serbian-activist/)
+- [Pixel Cellular Modem Zero-Day (2026)](https://securityaffairs.com/199193/security/google-patches-pixel-modem-zero-day-exploited-in-targeted-attacks.html)
+- [WeWorm: Zero-Click Worm over WeChat Calls (2026)](https://calif.io/research/weworm)
+- [AirBorne: AirPlay and CarPlay Zero-Click RCE (2025)](https://www.oligo.security/blog/airborne)
+- [Graphite Caught: Paragon iMessage Zero-Click (2025)](https://citizenlab.ca/research/first-forensic-confirmation-of-paragons-ios-mercenary-spyware-finds-journalists-targeted/)
+- [WhatsApp and ImageIO Zero-Click Chain (2025)](https://techcrunch.com/2025/08/29/whatsapp-fixes-zero-click-bug-used-to-hack-apple-users-with-spyware/)
+- [BLASTPASS: PassKit Image Zero-Click (2023)](https://citizenlab.ca/2023/09/blastpass-nso-group-iphone-zero-click-zero-day-exploit-captured-in-the-wild/)
+- [Internet-to-Baseband RCE in Exynos Modems (2023)](https://projectzero.google/2023/03/multiple-internet-to-baseband-remote-rce.html)
+- [Triple Threat: PWNYOURHOME and FINDMYPWN (2023)](https://citizenlab.ca/2023/04/nso-groups-pegasus-spyware-returns-in-2022/)
+- [FORCEDENTRY: NSO iMessage Zero-Click (2021)](https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html)
+- [The State of State Machines: Calls That Connect Unanswered (2021)](https://projectzero.google/2021/01/the-state-of-state-machines.html)
+- [BlueFrag: Android Bluetooth Zero-Click RCE (2020)](https://insinuator.net/2020/04/cve-2020-0022-an-android-8-0-9-0-bluetooth-zero-click-rce-bluefrag/)
+- [iOS Zero-Click Radio Proximity Exploit over AWDL (2020)](https://projectzero.google/2020/12/an-ios-zero-click-radio-proximity.html)
+- [Samsung Qmage MMS Zero-Click (2020)](https://projectzero.google/2020/07/mms-exploit-part-1-introduction-to-qmage.html)
+- [The Great iPwn: KISMET iMessage Zero-Click (2020)](https://citizenlab.ca/2020/12/the-great-ipwn-journalists-hacked-with-suspected-nso-group-imessage-zero-click-exploit/)
+- [Remote Interactionless iMessage Vulnerabilities (2019)](https://projectzero.google/2020/01/remote-iphone-exploitation-part-1.html)
+- [WhatsApp VoIP Call Zero-Click (NSO) (2019)](https://research.checkpoint.com/2019/the-nso-whatsapp-vulnerability-this-is-how-it-happened/)
+- [Stagefright: Android Media Framework RCE via MMS (2015)](https://blackhat.com/docs/us-15/materials/us-15-Drake-Stagefright-Scary-Code-In-The-Heart-Of-Android.pdf)
+
+### Routers and Edge Devices
+
+- [Cisco ASA/FTD VPN Web Server Pre-Auth RCE (2026)](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV)
+- [Citrix NetScaler Pre-Auth Command Injection (2026)](https://labs.watchtowr.com/oh-look-the-foot-gun-went-off-again-citrix-netscaler-preauth-command-injection-cve-2026-88771/)
+- [SonicWall SMA1000 Pre-Auth Deserialization (2025)](https://www.sonicwall.com/support/notices/product-notice-urgent-security-notification-sma-1000/kA1VN0000000RD70AM)
+- [WatchGuard Firebox IKEv2 Out-of-Bounds Write (2025)](https://labs.watchtowr.com/yikes-watchguard-fireware-os-ikev2-out-of-bounds-write-cve-2025-9242/)
+- [FortiOS SSL VPN Out-of-Bounds Write (2024)](https://tenable.com/blog/cve-2024-21762-critical-fortinet-fortios-out-of-bound-write-ssl-vpn-vulnerability)
+- [Ivanti Connect Secure Zero-Day Chain (2024)](https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-060b)
+- [PAN-OS GlobalProtect Zero-Day Command Injection (2024)](https://security.paloaltonetworks.com/CVE-2024-3400)
+- [Cisco IOS XE Web UI Zero-Day (2023)](https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-iosxe-webui-privesc-j22SaA4z.html)
+- [Zyxel Firewall IKE Packet Command Injection (2023)](https://www.rapid7.com/blog/post/ra-cve-2023-28771-analysis/)
+- [DrayTek Vigor Login Page Pre-Auth RCE (2022)](https://nvd.nist.gov/vuln/detail/cve-2022-32548)
+- [MikroTik Winbox Credential Disclosure to Root (2018)](https://www.tenable.com/blog/MikroTik-routeros-vulnerabilities-there-s-more-to-cve-2018-14847)
+
+### Cameras, NAS and Printers
+
+- [Canon Small Office Printer Network RCE (2026)](https://jvn.jp/en/vu/JVNVU99107852/)
+- [Brother Printer Default Password Generation Bypass (2025)](https://www.rapid7.com/blog/post/multiple-brother-devices-multiple-vulnerabilities-fixed/)
+- [D-Link NAS Hardcoded Account RCE (2024)](https://www.helpnetsecurity.com/2024/04/08/cve-2024-3273/)
+- [RISK:STATION Synology Zero-Click RCE (2024)](https://www.helpnetsecurity.com/2024/11/04/cve-2024-10443/)
+- [Zyxel NAS Pre-Auth Command Injection (2023)](https://www.ibm.com/think/x-force/ibm-identifies-zero-day-vulnerability-zyxel-nas-devices)
+- [DeadBolt Ransomware via QNAP Photo Station (2022)](https://www.qnap.com/en-us/security-advisory/QSA-22-24)
+- [Dahua Login Authentication Bypass (2021)](https://nvd.nist.gov/vuln/detail/CVE-2021-33044)
+- [Hikvision Camera Zero-Click Command Injection (2021)](https://www.rapid7.com/blog/post/ra-cve-2021-36260-analysis/)
+- [Printing Shellz: Wormable HP Printer RCE (2021)](https://blog.f-secure.com/hp-printer-vulnerabilities)
+- [ThroughTek Kalay IoT Camera Takeover (2021)](https://cloud.google.com/blog/topics/threat-intelligence/mandiant-discloses-critical-vulnerability-affecting-iot-devices)
+- [WD My Book Live Mass Wipe (2021)](https://www.bleepingcomputer.com/news/security/hackers-use-zero-day-to-mass-wipe-my-book-live-devices/amp/)
+
+### Energy, Drones and Robots
+
+- [DJI Drone Unauthenticated Bluetooth Command Interface (2026)](https://nvd.nist.gov/vuln/detail/CVE-2026-78306)
+- [PX4 Autopilot MAVLink Shell Access (2026)](https://nvd.nist.gov/vuln/detail/CVE-2026-1579)
+- [Tycon TPDIN Solar Controller Unauthenticated Takeover (2026)](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09)
+- [Universal Robots PolyScope Dashboard Server RCE (2026)](https://www.universal-robots.com/articles/ur/cybersecurity/cve-2026-8153-command-injection-in-the-polyscope-5-dashboard-server/)
+- [Vertiv UPS Network Card RCE (2026)](https://blog.claroty.com/team82/research/attacking-ups-network-cards-to-take-down-data-centers)
+- [SUN:DOWN: Sungrow, Growatt and SMA Solar Flaws (2025)](https://www.forescout.com/research-labs/sun-down-a-dark-side-to-solar-energy-grids/)
+- [Tigo Cloud Connect Advanced Hardcoded Admin Access (2025)](https://www.cisa.gov/news-events/ics-advisories/icsa-25-217-02)
+- [Voltronic ViewPower UPS Software Unauthenticated RCE (2025)](https://www.cisa.gov/news-events/ics-advisories/icsa-25-182-05)
+- [CyberPower PowerPanel Hardcoded Credentials (2024)](https://cisa.gov/news-events/ics-advisories/icsa-24-123-01)
+- [SolarView Compact Exploited Command Injection (2023)](https://www.vulncheck.com/blog/solarview-exploitation)
+- [TLStorm: APC Smart-UPS Zero-Click RCE (2022)](https://www.armis.com/research/tlstorm/)
 
 ---
 
@@ -1325,6 +1634,7 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [The Firmware Handbook - Jack Ganssle (2004)](https://www.amazon.com/Firmware-Handbook-Embedded-Technology/dp/075067606X)
 - [Learning Linux Binary Analysis - Ryan O'Neill (2016)](https://www.packtpub.com/en-bg/product/learning-linux-binary-analysis-9781782167112)
 - [Fuzzing Against the Machine (2023)](https://www.packtpub.com/product/fuzzing-against-the-machine/9781804614976)
+- [Practical Fuzzing - Rowan Hart (2026)](https://www.booksamillion.com/p/Practical-Fuzzing/Rowan-Hart/9781718504585)
 - [Rootkits and Bootkits - Matrosov, Rodionov, Bratus (2019)](https://nostarch.com/rootkits)
 - [Ghidra Software Reverse Engineering 2nd Edition (2025)](https://www.amazon.in/Ghidra-Software-Reverse-Engineering-Beginners-Second/dp/B0DJGQ91R5)
 - [The Ghidra Book 2nd Edition - Nance & Eagle (2026)](https://nostarch.com/ghidra-book-2e)
@@ -1358,6 +1668,7 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 #### NFC/RFID
 
 - [Near Field Communication (NFC): From Theory to Practice (2012)](https://www.amazon.in/Near-Field-Communication-NFC-Practice/dp/1119971098)
+- [Proxmark3 for Absolute Beginners, 2026 Edition - Gareth Holbrook (2026)](https://www.thriftbooks.com/w/proxmark3-for-absolute-beginners-2026-edition-a-simple-clear-no-stress-introduction-to-rfid--nfc-security-testing_gareth-holbrook/57677388/)
 - [Security Issues in Mobile NFC Devices - Michael Roland (2024)](https://link.springer.com/book/10.1007/978-3-319-15488-6)
 
 #### Automotive Security
@@ -1365,6 +1676,7 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [The Car Hacker's Handbook - Craig Smith (2016)](https://nostarch.com/carhacking)
 - [Building Secure Automotive IoT Applications - Oka et al. (2024)](https://www.packtpub.com/en-us/product/building-secure-automotive-iot-applications-9781835465509)
 - [Offensive Automotive Cybersecurity - Nasser & Oka (2025)](https://www.packtpub.com/en-us/product/offensive-automotive-cybersecurity-9781836648628)
+- [Automotive Cybersecurity: Protecting Connected and Autonomous Vehicles (2026)](https://he.kendallhunt.com/product/automotive-cybersecurity-protecting-connected-and-autonomous-vehicles)
 
 #### Industrial and General Security
 
@@ -1372,6 +1684,7 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [Black Hat Python 2nd Edition (2021)](https://nostarch.com/black-hat-python-2nd-edition)
 - [Attacking Network Protocols - James Forshaw (2017)](https://nostarch.com/networkprotocols)
 - [Securing Industrial Control Systems - Rahman et al. (2026)](https://www.amazon.com/Securing-Industrial-Control-Systems-Technologies/dp/303203017X)
+- [Incident Management for Industrial Control Systems - Durgesh Kalya (2026)](https://www.oreilly.com/library/view/incident-management-for/9781835469712/)
 
 #### White Papers and Reports
 
