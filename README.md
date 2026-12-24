@@ -376,6 +376,7 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [Recording Specific Radio Signals](https://www.rtl-sdr.com/freqwatch-rtl-sdr-frequency-scanner-recorder/)
 - [Replay Attacks with Raspberry Pi and rpitx](https://www.rtl-sdr.com/tutorial-replay-attacks-with-an-rtl-sdr-raspberry-pi-and-rpitx/)
 - [Reverse Engineering a Car Key Fob Signal](https://0x44.cc/radio/2024/03/13/reversing-a-car-key-fob-signal.html)
+- [rtl_433 Tutorial: Decode 433 MHz Sensors and TPMS](https://ocsaly.com/rtl-433-tutorial/)
 - [GRCON 2021 - Capture the Signal](https://blog.tclaverie.eu/posts/grcon-2021---capture-the-signal/)
 
 ### Bluetooth / BLE
@@ -1228,6 +1229,7 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [How I Hacked my Car Series - Parts 1-6](https://programmingwithstyle.com/posts/howihackedmycar/)
 - [How I Also Hacked my Car](https://goncalomb.com/blog/2024/01/30/f57cf19b-how-i-also-hacked-my-car)
 - [Extracting Secure Onboard Communication (SecOC) keys from a 2021 Toyota RAV4 Prime](https://icanhack.nl/blog/secoc-key-extraction/)
+- [How Keyless Entry Works: LF, UHF and Relay Attacks (interactive 3D)](https://ocsaly.com/how-keyless-entry-works/)
 - [Recovering an ECU firmware using disassembler and branches](https://blog.quarkslab.com/recovering-an-ecu-firmware-using-disassembler-and-branches.html)
 - [Automotive Memory Protection Units: Uncovering Hidden Vulnerabilities](https://plaxidityx.com/blog/blog-post/is-your-memory-protecteduncovering-hidden-vulnerabilities-in-automotive-mpu-mechanisms/)
 - [Web Hackers vs The Auto Industry: Critical Vulnerabilities in Cars (Sam Curry, 2023)](https://samcurry.net/web-hackers-vs-the-auto-industry/)
