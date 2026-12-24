@@ -177,6 +177,7 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [A Journey into IoT Hardware Hacking: UART](https://techblog.mediaservice.net/2019/03/a-journey-into-iot-hardware-hacking-uart/)
 - [Accessing and Dumping Firmware Through UART](https://www.cyberark.com/resources/threat-research-blog/fantastic-rootkits-and-where-to-find-them-part-1)
 - [UART Connections and Dynamic Analysis on Linksys e1000](https://www.youtube.com/watch?v=ix6rSV2Dj44)
+- [Decoded U-Boot, Linux and OpenWrt boot log lines](https://bootintel.com/decode)
 
 #### JTAG
 
@@ -709,6 +710,7 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [unblob - Extraction Framework](https://github.com/onekey-sec/unblob)
 - [Checksec.sh](https://github.com/slimm609/checksec.sh)
 - [Firmware Modification Kit](https://code.google.com/archive/p/firmware-mod-kit/)
+- [BootIntel CLI - Boot Log Analysis over UART](https://github.com/BootIntel/cli)
 
 ### Dynamic Analysis and Emulation
 
