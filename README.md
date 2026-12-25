@@ -1511,6 +1511,7 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [PublicWWW](https://publicwww.com/)
 - [FCC ID Database](https://fccid.io/)
 - [CVE PoC Search](https://labs.jamessawyer.co.uk/cves/) - Search public GitHub PoC repositories by CVE ID.
+- [NyxGuard](https://platform.nyxsynth.com/nyxguard) - Free live TLS and post-quantum readiness scanner inspecting X.509 certificates and cipher suites with CycloneDX 1.6 CBOM JSON export.
 
 ---
 
