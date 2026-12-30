@@ -1550,6 +1550,7 @@ Security research and exploitation techniques for IoT, embedded, industrial, and
 - [ETSI EN 303 645 - Cyber Security for Consumer IoT](https://www.etsi.org/deliver/etsi_en/303600_303699/303645/02.01.01_60/en_303645v020101p.pdf)
 - [OWASP IoT Top 10 (2018)](https://owasp.org/www-pdf-archive/OWASP-IoT-Top-10-2018-final.pdf)
 - [OWASP IoT Project](https://owasp.org/www-project-internet-of-things/)
+- [EU Cyber Resilience Act IoT Compliance - Connected Hardware, Firmware and Smart Home Devices](https://cyberresilienceactdirectory.com/guides/cyber-resilience-act-iot-compliance)
 
 #### Hardening Guides
 
